@@ -37,7 +37,12 @@ export async function generateAINewsFeed(input: GenerateAINewsFeedInput): Promis
     if (!process.env.GEMINI_API_KEY) {
     return generateDummyNewsFeed(input);
   }
-  return generateAINewsFeedFlow(input);
+  try {
+    return await generateAINewsFeedFlow(input);
+  } catch (e) {
+    console.error(e);
+    return generateDummyNewsFeed(input);
+  }
 }
 
 const prompt = ai.definePrompt({
