@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col items-center md:items-start gap-2">
           <Logo />
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Stealth Portal. All Rights Reserved.
+            © {new Date().getFullYear()} Metal Legacy. All Rights Reserved.
           </p>
            <p className="text-xs text-muted-foreground/50">
             This is a fictional website for portfolio purposes and is not affiliated with Konami.

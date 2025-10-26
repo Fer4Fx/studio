@@ -11,19 +11,38 @@ export default function MediaPage() {
     <div className="container mx-auto px-4 py-12 md:py-20">
       <div className="flex flex-col items-center text-center mb-12">
         <ImageIcon className="size-16 text-primary mb-4" />
-        <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4">Media Gallery</h1>
+        <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4">Archive Visuals & Sound</h1>
         <p className="text-lg text-muted-foreground max-w-3xl">
-          Explore a declassified collection of visual assets from across the series, including in-game screenshots and official concept art.
+          Step inside the visual memory of Metal Legacy. Watch trailers, explore concept renders, and listen to the sounds that defined an era of tactical art and storytelling.
         </p>
       </div>
 
       <Tabs defaultValue="screenshots" className="w-full">
-        <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-8">
-          <TabsTrigger value="screenshots">Screenshots</TabsTrigger>
-          <TabsTrigger value="concept-art">Concept Art</TabsTrigger>
+        <TabsList className="grid w-full max-w-lg mx-auto grid-cols-3 mb-8">
+          <TabsTrigger value="videos">Videos</TabsTrigger>
+          <TabsTrigger value="screenshots">Images</TabsTrigger>
+          <TabsTrigger value="concept-art">Audio</TabsTrigger>
         </TabsList>
+        <TabsContent value="videos">
+            <p className="text-center text-muted-foreground">Mission teasers, retrospectives, behind-the-scenes.</p>
+             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+                {screenshots.slice(0,3).map((image) => (
+                <div key={image.id} className="group relative aspect-video overflow-hidden rounded-lg">
+                    <Image
+                    src={image.imageUrl}
+                    alt={image.description}
+                    fill
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    data-ai-hint={image.imageHint}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    />
+                </div>
+                ))}
+            </div>
+        </TabsContent>
         <TabsContent value="screenshots">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <p className="text-center text-muted-foreground">High-res artwork, in-game captures, poster collections.</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
             {screenshots.map((image) => (
               <div key={image.id} className="group relative aspect-video overflow-hidden rounded-lg">
                 <Image
@@ -39,7 +58,8 @@ export default function MediaPage() {
           </div>
         </TabsContent>
         <TabsContent value="concept-art">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <p className="text-center text-muted-foreground">Ambient soundtracks, radio chatter, and tactical themes.</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
             {conceptArt.map((image) => (
               <div key={image.id} className="group relative aspect-video overflow-hidden rounded-lg">
                 <Image

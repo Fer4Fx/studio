@@ -24,26 +24,26 @@ const navCards = [
   },
   {
     href: '/news',
-    title: 'Intel & News',
+    title: 'Field Reports',
     description: 'The latest field intelligence.',
     icon: <Newspaper className="size-8 text-accent" />,
   },
   {
     href: '/media',
-    title: 'Media Gallery',
+    title: 'Archive Visuals',
     description: 'Declassified assets and visuals.',
     icon: <ImageIcon className="size-8 text-accent" />,
   },
   {
     href: '/timeline',
-    title: 'History',
+    title: 'Chronology',
     description: 'Uncover the complete timeline.',
     icon: <Clock className="size-8 text-accent" />,
   },
   {
     href: '/about',
     title: 'About',
-    description: 'Learn more about this portal.',
+    description: 'Learn more about this project.',
     icon: <BookUser className="size-8 text-accent" />,
   },
 ];
@@ -102,10 +102,10 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 flex flex-col items-center space-y-6 p-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold text-white drop-shadow-lg animate-fade-in-up">
-            A LEGACY OF STEALTH
+            Metal Legacy: Tactical Archives
           </h1>
           <p className="text-lg md:text-xl text-gray-300 max-w-2xl drop-shadow-md animate-fade-in-up animation-delay-300">
-            Explore the universe of the world's greatest stealth-action series.
+            Welcome to Metal Legacy, a digital archive celebrating decades of tactical espionage, legendary operatives, and the evolution of stealth itself.
           </p>
           <Button
             asChild
@@ -113,7 +113,7 @@ export default function Home() {
             className="bg-primary hover:bg-primary/90 text-primary-foreground animate-fade-in-up animation-delay-600"
           >
             <Link href="/games">
-              Begin Your Mission <ArrowRight className="ml-2" />
+              Enter the archives <ArrowRight className="ml-2" />
             </Link>
           </Button>
         </div>
@@ -142,7 +142,7 @@ export default function Home() {
 
         <section className="mb-16">
           <h2 className="text-3xl font-bold font-headline mb-8 flex items-center gap-3">
-            <Newspaper className="text-primary" /> Latest Intel
+            <Newspaper className="text-primary" /> Field Reports & Updates
           </h2>
           <NewsFeed />
         </section>

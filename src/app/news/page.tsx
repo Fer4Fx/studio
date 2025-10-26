@@ -4,7 +4,6 @@ import { Newspaper } from 'lucide-react';
 import Link from 'next/link';
 
 async function NewsPageContent() {
-  // Fetch more articles for the dedicated news page
   const newsFeed = await generateAINewsFeed({
     query: 'Metal Gear Solid franchise news and updates',
     numArticles: 10,
@@ -34,7 +33,7 @@ async function NewsPageContent() {
               rel="noopener noreferrer"
               className="text-sm text-primary hover:underline mt-4 inline-block"
             >
-              Read Full Article &rarr;
+              View transmission &rarr;
             </a>
           </CardContent>
         </Card>
@@ -48,9 +47,9 @@ export default function NewsPage() {
     <div className="container mx-auto px-4 py-12 md:py-20">
       <div className="flex flex-col items-center text-center mb-12">
         <Newspaper className="size-16 text-primary mb-4" />
-        <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4">Latest Intel</h1>
+        <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4">Field Reports & Updates</h1>
         <p className="text-lg text-muted-foreground max-w-3xl">
-          Your centralized hub for all breaking news, announcements, and updates from the world of tactical espionage operations.
+          Stay informed on the latest operations, updates, and transmissions from the Metal Legacy command center.
         </p>
       </div>
       <NewsPageContent />

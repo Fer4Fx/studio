@@ -6,7 +6,7 @@ import { Footer } from '@/components/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Stealth Portal',
+  title: 'Metal Legacy: Tactical Archives',
   description: 'A portal for the legendary stealth action series.',
 };
 
