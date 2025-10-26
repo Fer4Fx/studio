@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A soldier in tactical gear looking over a futuristic city at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1653451652150-bbd8c348c41d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWxpdGFyeSUyMHNvbGRpZXJ8ZW58MHx8fHwxNzYxNDQ5Nzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "military soldier"
+    },
+    {
+      "id": "game-cover-1",
+      "description": "Cover art for a stealth game featuring a cybernetic ninja.",
+      "imageUrl": "https://images.unsplash.com/photo-1604632135118-93dc9fe5babe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3liZXJuZXRpYyUyMG5pbmphfGVufDB8fHx8MTc2MTM5Mzk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cybernetic ninja"
+    },
+    {
+      "id": "game-cover-2",
+      "description": "Cover art for a stealth game set in a jungle.",
+      "imageUrl": "https://images.unsplash.com/photo-1711890804332-5f67b1049b92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqdW5nbGUlMjBzdGVhbHRofGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle stealth"
+    },
+    {
+      "id": "game-cover-3",
+      "description": "Cover art for a stealth game featuring a giant bipedal robot.",
+      "imageUrl": "https://images.unsplash.com/photo-1710098455568-441061ab4dfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3RlYWx0aCUyMHJvYm90fGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stealth robot"
+    },
+    {
+      "id": "game-cover-4",
+      "description": "Cover art for a portable stealth game.",
+      "imageUrl": "https://images.unsplash.com/photo-1603459404736-ee279d02d26c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwc29sZGllcnxlbnwwfHx8fDE3NjE0MjM5MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic soldier"
+    },
+    {
+      "id": "game-1-gallery-1",
+      "description": "Screenshot of a character sneaking in a high-tech facility.",
+      "imageUrl": "https://images.unsplash.com/photo-1759217801394-3f73930dc6bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGVhbHRoJTIwYWN0aW9ufGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stealth action"
+    },
+    {
+      "id": "game-1-gallery-2",
+      "description": "Concept art of a main character.",
+      "imageUrl": "https://images.unsplash.com/photo-1758862493310-5e54994adf95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGFyYWN0ZXIlMjBjb25jZXB0fGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "character concept"
+    },
+    {
+      "id": "game-2-gallery-1",
+      "description": "Screenshot of a character in a dense jungle environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1754388382343-de6711e10a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqdW5nbGUlMjB3YXJmYXJlfGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle warfare"
+    },
+    {
+      "id": "game-2-gallery-2",
+      "description": "Concept art of a vehicle.",
+      "imageUrl": "https://images.unsplash.com/photo-1505977404378-3a0e28ec6488?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtaWxpdGFyeSUyMHZlaGljbGV8ZW58MHx8fHwxNzYxNTAzMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "military vehicle"
+    },
+    {
+      "id": "media-1",
+      "description": "Promotional art for the series.",
+      "imageUrl": "https://images.unsplash.com/photo-1759701547646-acb29362adf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2ktZmklMjBzb2xkaWVyfGVufDB8fHx8MTc2MTQ1MTE4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi soldier"
+    },
+    {
+      "id": "media-2",
+      "description": "Screenshot from a cinematic cutscene.",
+      "imageUrl": "https://images.unsplash.com/photo-1719413046059-d534f794aaa1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaW5lbWF0aWMlMjBzY2VuZXxlbnwwfHx8fDE3NjE1MDMzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinematic scene"
+    },
+    {
+      "id": "media-3",
+      "description": "Concept art of a high-tech weapon.",
+      "imageUrl": "https://images.unsplash.com/photo-1636908249259-6a3e87dc817b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmdXR1cmlzdGljJTIwd2VhcG9ufGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic weapon"
+    },
+    {
+      "id": "media-4",
+      "description": "Screenshot of a boss battle.",
+      "imageUrl": "https://images.unsplash.com/photo-1568223737328-01d2875ae729?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyb2JvdCUyMGJhdHRsZXxlbnwwfHx8fDE3NjE1MDMzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robot battle"
+    },
+    {
+      "id": "media-5",
+      "description": "Concept art of an enemy soldier.",
+      "imageUrl": "https://images.unsplash.com/photo-1623232275123-b13f040cab67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbmVteSUyMHNvbGRpZXJ8ZW58MHx8fHwxNzYxNTAzMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "enemy soldier"
+    },
+    {
+      "id": "media-6",
+      "description": "Landscape concept art.",
+      "imageUrl": "https://images.unsplash.com/photo-1579912436616-f74ceee1ae07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXIlMjB6b25lfGVufDB8fHx8MTc2MTUwMzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "war zone"
+    }
+  ]
 }
